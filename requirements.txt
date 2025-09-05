@@ -1,0 +1,11 @@
+sqlalchemy>=2.0
+alembic
+anthropic==0.45.2
+python-dotenv==1.0.1
+pymysql
+uvicorn
+fastapi
+pydantic[email]
+passlib[bcrypt]
+python-jose[cryptography]
+python-multipart
